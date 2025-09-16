@@ -85,13 +85,13 @@ mkdir -p ~/.config/
         echo "Installing picom configs..."
          cp ./config/picom.conf ~/.config/picom.conf;
     fi
-    if [ -f ~/.config/alacritty.yml ]; then
+    if [ -f ~/.config/alacritty.toml ]; then
         echo "Alacritty configs detected, backing up..."
-        cp ~/.config/alacritty.yml ~/.config/alacritty.yml.old;
-        cp ./config/alacritty.yml ~/.config/alacritty.yml;
+        cp ~/.config/alacritty.toml ~/.config/alacritty.toml.old;
+        cp ./config/alacritty.toml ~/.config/alacritty.toml;
     else
         echo "Installing alacritty configs..."
-         cp ./config/alacritty.yml ~/.config/alacritty.yml;
+         cp ./config/alacritty.toml ~/.config/alacritty.toml;
     fi
     if [ -d ~/.config/dunst ]; then
         echo "Dunst configs detected, backing up..."
